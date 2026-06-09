@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://igw4yvfncjki"
+path="res://.godot/imported/ember_out_big.fnt-618b715cb0f0615e9ce7e124fb2c954d.fontdata"
+
+[deps]
+
+source_file="res://assets/gen/fonts/ember_out_big.fnt"
+dest_files=["res://.godot/imported/ember_out_big.fnt-618b715cb0f0615e9ce7e124fb2c954d.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

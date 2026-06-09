@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://c1oe37pc52r4h"
+path="res://.godot/imported/ember.fnt-4353b24d2cb47d46c94f4e6e3ef47c28.fontdata"
+
+[deps]
+
+source_file="res://assets/gen/fonts/ember.fnt"
+dest_files=["res://.godot/imported/ember.fnt-4353b24d2cb47d46c94f4e6e3ef47c28.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2
