@@ -1,0 +1,15 @@
+# Godot
+.godot/
+*.translation
+export/
+*.apk
+*.aab
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
